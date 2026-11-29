@@ -1,11 +1,32 @@
 {
   "headline": [
     {
-      "title": "具身公司抱团回应：通用大模型跨维打击？没那么简单",
-      "link": "https://www.qbitai.com/2026/11/513125.html",
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "link": "https://www.qbitai.com/2026/11/513555.html",
       "source": "qbitai",
-      "pub_date": "2026-11-27 03:33",
-      "summary": ""
+      "pub_date": "2026-11-28 14:29",
+      "summary": "这两天转投Gemini的有福了！"
+    },
+    {
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "link": "https://www.qbitai.com/2026/11/513535.html",
+      "source": "qbitai",
+      "pub_date": "2026-11-28 14:12",
+      "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了"
+    },
+    {
+      "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
+      "link": "https://www.qbitai.com/2026/11/513463.html",
+      "source": "qbitai",
+      "pub_date": "2026-11-28 12:25",
+      "summary": "为了证明黎曼猜想，他已经准备了十几年"
+    },
+    {
+      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+      "link": "https://www.qbitai.com/2026/11/513428.html",
+      "source": "qbitai",
+      "pub_date": "2026-11-28 05:54",
+      "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？"
     },
     {
       "title": "股价破发、用户抱怨、创始人套现，Anthropic CEO 深夜回应：我从没想过让 AI 统治人类",
@@ -13,51 +34,9 @@
       "source": "infoq",
       "pub_date": "2026-11-27 19:56",
       "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    },
-    {
-      "title": "瞄准“走偏”与“健忘”两道难题：蚂蚁灵波发布两大模型，补齐机器人空间导航能力",
-      "link": "https://www.infoq.cn/article/zRubhYcrBMTrOvzjlPQN?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-11-27 16:15",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/zRubhYcrBMTrOvzjlPQN?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    },
-    {
-      "title": "破发不算最疼，Claude Code核心班底被OpenAI疯狂收割才是：Anthropic的编程王座悬了？",
-      "link": "https://www.infoq.cn/article/z9IwzAY8hP15oDa2VKi6?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-11-26 15:35",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/z9IwzAY8hP15oDa2VKi6?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    },
-    {
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "source": "techcrunch_ai",
-      "pub_date": "2026-11-25 20:03",
-      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
     }
   ],
   "product": [
-    {
-      "title": "DeepSeek APP突然更新账单，网友：要收费了？",
-      "link": "https://www.qbitai.com/2026/11/513305.html",
-      "source": "qbitai",
-      "pub_date": "2026-11-27 07:29",
-      "summary": "网页App双端亮出聊天账单"
-    },
-    {
-      "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
-      "link": "https://www.qbitai.com/2026/11/513211.html",
-      "source": "qbitai",
-      "pub_date": "2026-11-27 04:05",
-      "summary": "11 月 27 日，蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0"
-    },
-    {
-      "title": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
-      "link": "https://www.qbitai.com/2026/11/513155.html",
-      "source": "qbitai",
-      "pub_date": "2026-11-27 03:45",
-      "summary": "3D生成的竞争重点正在从“能看”转向“能用”"
-    },
     {
       "title": "十年：谷歌更新 SRE 著作，拥抱 AI 时代",
       "link": "https://www.infoq.cn/article/vD2gdB9ER7QgjD0W5wds?utm_source=rss&utm_medium=article",
@@ -70,13 +49,6 @@
   "research": [],
   "industry": [
     {
-      "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
-      "link": "https://www.qbitai.com/2026/11/513194.html",
-      "source": "qbitai",
-      "pub_date": "2026-11-27 04:05",
-      "summary": "企业需要有用的 AI"
-    },
-    {
       "title": "华映资本董事总经理李岩已确认出席 AICon北京，分享AI 落地中值得持续积累的能力",
       "link": "https://www.infoq.cn/article/SfAOlgtjHYikEQUKrRVT?utm_source=rss&utm_medium=article",
       "source": "infoq",
@@ -85,6 +57,27 @@
     }
   ],
   "other": [
+    {
+      "title": "200亿美元…史上最贵AI自媒体",
+      "link": "https://www.qbitai.com/2026/11/513577.html",
+      "source": "qbitai",
+      "pub_date": "2026-11-28 14:38",
+      "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。"
+    },
+    {
+      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+      "link": "https://www.qbitai.com/2026/11/513507.html",
+      "source": "qbitai",
+      "pub_date": "2026-11-28 12:53",
+      "summary": "这还只是热身"
+    },
+    {
+      "title": "最新：黎曼猜想证明通过独立验证！",
+      "link": "https://www.qbitai.com/2026/11/513484.html",
+      "source": "qbitai",
+      "pub_date": "2026-11-28 12:42",
+      "summary": "六种检查全通过"
+    },
     {
       "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
       "link": "https://www.qbitai.com/2026/11/513352.html",
@@ -98,27 +91,6 @@
       "source": "qbitai",
       "pub_date": "2026-11-27 11:18",
       "summary": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证"
-    },
-    {
-      "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
-      "link": "https://www.qbitai.com/2026/11/513320.html",
-      "source": "qbitai",
-      "pub_date": "2026-11-27 07:39",
-      "summary": "淡泊名利，实至名归🎉"
-    },
-    {
-      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-      "link": "https://www.qbitai.com/2026/11/513227.html",
-      "source": "qbitai",
-      "pub_date": "2026-11-27 07:01",
-      "summary": "地图能随时修，记忆能跨任务用"
-    },
-    {
-      "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
-      "link": "https://www.qbitai.com/2026/11/513163.html",
-      "source": "qbitai",
-      "pub_date": "2026-11-27 03:53",
-      "summary": "Quickwit查询总耗时降31%，最高降87%"
     }
   ]
 }
