@@ -1,32 +1,18 @@
 {
   "headline": [
     {
-      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-      "link": "https://www.qbitai.com/2026/11/513555.html",
+      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "link": "https://www.qbitai.com/2026/11/513627.html",
       "source": "qbitai",
-      "pub_date": "2026-11-28 14:29",
-      "summary": "这两天转投Gemini的有福了！"
+      "pub_date": "2026-11-29 04:20",
+      "summary": "怕是要被Claude给搅黄了"
     },
     {
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "link": "https://www.qbitai.com/2026/11/513535.html",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "link": "https://www.qbitai.com/2026/11/513611.html",
       "source": "qbitai",
-      "pub_date": "2026-11-28 14:12",
-      "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了"
-    },
-    {
-      "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-      "link": "https://www.qbitai.com/2026/11/513463.html",
-      "source": "qbitai",
-      "pub_date": "2026-11-28 12:25",
-      "summary": "为了证明黎曼猜想，他已经准备了十几年"
-    },
-    {
-      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-      "link": "https://www.qbitai.com/2026/11/513428.html",
-      "source": "qbitai",
-      "pub_date": "2026-11-28 05:54",
-      "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？"
+      "pub_date": "2026-11-29 03:30",
+      "summary": "马斯克：亟需反内鬼机制"
     },
     {
       "title": "股价破发、用户抱怨、创始人套现，Anthropic CEO 深夜回应：我从没想过让 AI 统治人类",
@@ -34,9 +20,37 @@
       "source": "infoq",
       "pub_date": "2026-11-27 19:56",
       "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "techcrunch_ai",
+      "pub_date": "2026-11-28 20:45",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "techcrunch_ai",
+      "pub_date": "2026-11-28 17:46",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
     }
   ],
   "product": [
+    {
+      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+      "link": "https://www.qbitai.com/2026/11/513820.html",
+      "source": "qbitai",
+      "pub_date": "2026-11-30 03:41",
+      "summary": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源"
+    },
+    {
+      "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+      "link": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-11-30 11:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    },
     {
       "title": "十年：谷歌更新 SRE 著作，拥抱 AI 时代",
       "link": "https://www.infoq.cn/article/vD2gdB9ER7QgjD0W5wds?utm_source=rss&utm_medium=article",
@@ -58,39 +72,39 @@
   ],
   "other": [
     {
-      "title": "200亿美元…史上最贵AI自媒体",
-      "link": "https://www.qbitai.com/2026/11/513577.html",
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "link": "https://www.qbitai.com/2026/11/513789.html",
       "source": "qbitai",
-      "pub_date": "2026-11-28 14:38",
-      "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。"
+      "pub_date": "2026-11-30 00:41",
+      "summary": "原生货运物理AI"
     },
     {
-      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-      "link": "https://www.qbitai.com/2026/11/513507.html",
+      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "link": "https://www.qbitai.com/2026/11/513767.html",
       "source": "qbitai",
-      "pub_date": "2026-11-28 12:53",
-      "summary": "这还只是热身"
+      "pub_date": "2026-11-29 14:27",
+      "summary": "辍学并加入AI实验室"
     },
     {
-      "title": "最新：黎曼猜想证明通过独立验证！",
-      "link": "https://www.qbitai.com/2026/11/513484.html",
+      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "link": "https://www.qbitai.com/2026/11/513753.html",
       "source": "qbitai",
-      "pub_date": "2026-11-28 12:42",
-      "summary": "六种检查全通过"
+      "pub_date": "2026-11-29 14:27",
+      "summary": ""
     },
     {
-      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-      "link": "https://www.qbitai.com/2026/11/513352.html",
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "link": "https://www.qbitai.com/2026/11/513721.html",
       "source": "qbitai",
-      "pub_date": "2026-11-27 14:07",
-      "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。"
+      "pub_date": "2026-11-29 06:48",
+      "summary": ""
     },
     {
-      "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
-      "link": "https://www.qbitai.com/2026/11/513346.html",
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "link": "https://www.qbitai.com/2026/11/513695.html",
       "source": "qbitai",
-      "pub_date": "2026-11-27 11:18",
-      "summary": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证"
+      "pub_date": "2026-11-29 06:37",
+      "summary": ""
     }
   ]
 }
