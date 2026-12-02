@@ -1,6 +1,13 @@
 {
   "headline": [
     {
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "link": "https://www.qbitai.com/2026/12/514404.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-02 06:22",
+      "summary": "万亿参数，2200 Token/s"
+    },
+    {
       "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
       "link": "https://www.qbitai.com/2026/12/514239.html",
       "source": "qbitai",
@@ -15,89 +22,97 @@
       "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改"
     },
     {
-      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
-      "link": "https://www.qbitai.com/2026/12/514115.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-01 04:01",
-      "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题"
-    },
-    {
-      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
-      "link": "https://www.qbitai.com/2026/12/514071.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-01 03:45",
-      "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场"
-    },
-    {
-      "title": "AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
-      "link": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&utm_medium=article",
+      "title": "影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车",
+      "link": "https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-01 14:11",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-02 15:43",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    },
+    {
+      "title": "语音大模型调用量增长背后，企业的语音需求变了",
+      "link": "https://www.infoq.cn/article/KqlfZkVuG4yYf2kZBzsx?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-02 14:03",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/KqlfZkVuG4yYf2kZBzsx?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "product": [
+    {
+      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "link": "https://www.qbitai.com/2026/12/514331.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-02 00:05",
+      "summary": "明年要把72颗Rubin送进太空"
+    },
     {
       "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
       "link": "https://www.qbitai.com/2026/12/514193.html",
       "source": "qbitai",
       "pub_date": "2026-12-01 09:39",
       "summary": "用更少的Token，兑现更强的智能。"
-    },
-    {
-      "title": "AI 产品上线后，第一批用户从哪里来？",
-      "link": "https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-01 18:59",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
-  "funding": [],
+  "funding": [
+    {
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "link": "https://www.qbitai.com/2026/12/514400.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-02 06:04",
+      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地"
+    },
+    {
+      "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+      "link": "https://www.qbitai.com/2026/12/514369.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-02 02:10",
+      "summary": "李斌：蔚来在国内还有翻倍空间"
+    }
+  ],
   "research": [],
   "industry": [
     {
-      "title": "AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk",
-      "link": "https://www.infoq.cn/video/xrgF41ELEU6HJ4EtRko8?utm_source=rss&utm_medium=article",
+      "title": "AI Native 落地的天坑地缝：不是模型不够强，是组织装不下概率",
+      "link": "https://www.infoq.cn/article/aL0OyeDH84VB9Ygw8RvJ?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-01 10:43",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/video/xrgF41ELEU6HJ4EtRko8?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-02 10:38",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/aL0OyeDH84VB9Ygw8RvJ?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "other": [
     {
-      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
-      "link": "https://www.qbitai.com/2026/12/514127.html",
+      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+      "link": "https://www.qbitai.com/2026/12/514391.html",
       "source": "qbitai",
-      "pub_date": "2026-12-01 05:02",
-      "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划"
+      "pub_date": "2026-12-02 03:17",
+      "summary": "12月9日，锁定MEET2027智能未来大会"
     },
     {
-      "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
-      "link": "https://www.qbitai.com/2026/12/514038.html",
+      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+      "link": "https://www.qbitai.com/2026/12/514312.html",
       "source": "qbitai",
-      "pub_date": "2026-12-01 00:40",
-      "summary": "不必从头训模型"
+      "pub_date": "2026-12-01 15:03",
+      "summary": "“造车不是主要瓶颈了”"
     },
     {
-      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
-      "link": "https://www.qbitai.com/2026/12/514008.html",
+      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+      "link": "https://www.qbitai.com/2026/12/514272.html",
       "source": "qbitai",
-      "pub_date": "2026-12-01 00:33",
-      "summary": "全球AI前沿研究，又盯上了游戏"
+      "pub_date": "2026-12-01 13:33",
+      "summary": "技术红利正在向建模之外的制作链条扩散。"
     },
     {
-      "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
-      "link": "https://www.qbitai.com/2026/11/513962.html",
-      "source": "qbitai",
-      "pub_date": "2026-11-30 14:43",
-      "summary": "11月28日，WISE2026商业之王大会在北京亦庄收官。"
+      "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+      "link": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-02 19:27",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     },
     {
-      "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
-      "link": "https://www.qbitai.com/2026/11/513919.html",
-      "source": "qbitai",
-      "pub_date": "2026-11-30 08:52",
-      "summary": ""
+      "title": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+      "link": "https://www.infoq.cn/video/kvEOTD0eJQUIIgpsYs0h?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-02 17:48",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/video/kvEOTD0eJQUIIgpsYs0h?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ]
 }
