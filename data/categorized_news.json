@@ -8,50 +8,35 @@
       "summary": "万亿参数，2200 Token/s"
     },
     {
-      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
-      "link": "https://www.qbitai.com/2026/12/514239.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-01 10:30",
-      "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查"
-    },
-    {
-      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-      "link": "https://www.qbitai.com/2026/12/514133.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-01 09:25",
-      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改"
-    },
-    {
-      "title": "影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车",
-      "link": "https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro?utm_source=rss&utm_medium=article",
+      "title": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
+      "link": "https://www.infoq.cn/article/4HGKwHHAyGsSEBNufvqk?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-02 15:43",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-03 15:33",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/4HGKwHHAyGsSEBNufvqk?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     },
     {
-      "title": "语音大模型调用量增长背后，企业的语音需求变了",
-      "link": "https://www.infoq.cn/article/KqlfZkVuG4yYf2kZBzsx?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-02 14:03",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/KqlfZkVuG4yYf2kZBzsx?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "source": "openai_blog",
+      "pub_date": "2026-12-03 14:00",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+    },
+    {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "openai_blog",
+      "pub_date": "2026-12-02 01:05",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "link": "https://openai.com/business/customer-stories/godaddy",
+      "source": "openai_blog",
+      "pub_date": "2026-12-02 00:00",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
     }
   ],
-  "product": [
-    {
-      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-      "link": "https://www.qbitai.com/2026/12/514331.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-02 00:05",
-      "summary": "明年要把72颗Rubin送进太空"
-    },
-    {
-      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-      "link": "https://www.qbitai.com/2026/12/514193.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-01 09:39",
-      "summary": "用更少的Token，兑现更强的智能。"
-    }
-  ],
+  "product": [],
   "funding": [
     {
       "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
@@ -59,60 +44,53 @@
       "source": "qbitai",
       "pub_date": "2026-12-02 06:04",
       "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地"
-    },
-    {
-      "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
-      "link": "https://www.qbitai.com/2026/12/514369.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-02 02:10",
-      "summary": "李斌：蔚来在国内还有翻倍空间"
     }
   ],
   "research": [],
   "industry": [
     {
-      "title": "AI Native 落地的天坑地缝：不是模型不够强，是组织装不下概率",
-      "link": "https://www.infoq.cn/article/aL0OyeDH84VB9Ygw8RvJ?utm_source=rss&utm_medium=article",
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "link": "https://www.infoq.cn/article/yHz3ss5dLFha1uGTHLq8?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-02 10:38",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/aL0OyeDH84VB9Ygw8RvJ?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-03 14:49",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/yHz3ss5dLFha1uGTHLq8?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "other": [
     {
-      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-      "link": "https://www.qbitai.com/2026/12/514391.html",
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "link": "https://www.qbitai.com/2026/12/514545.html",
       "source": "qbitai",
-      "pub_date": "2026-12-02 03:17",
-      "summary": "12月9日，锁定MEET2027智能未来大会"
+      "pub_date": "2026-12-03 06:41",
+      "summary": "AI数据行业的游戏规则变了"
     },
     {
-      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
-      "link": "https://www.qbitai.com/2026/12/514312.html",
+      "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+      "link": "https://www.qbitai.com/2026/12/514540.html",
       "source": "qbitai",
-      "pub_date": "2026-12-01 15:03",
-      "summary": "“造车不是主要瓶颈了”"
+      "pub_date": "2026-12-03 06:05",
+      "summary": "魏牌迈向全动力布局"
     },
     {
-      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
-      "link": "https://www.qbitai.com/2026/12/514272.html",
+      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+      "link": "https://www.qbitai.com/2026/12/514531.html",
       "source": "qbitai",
-      "pub_date": "2026-12-01 13:33",
-      "summary": "技术红利正在向建模之外的制作链条扩散。"
+      "pub_date": "2026-12-03 04:59",
+      "summary": "跻身300B量级第一梯队"
     },
     {
-      "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
-      "link": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-02 19:27",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+      "link": "https://www.qbitai.com/2026/12/514527.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-03 02:25",
+      "summary": "异构智能计算联合实验室在浙江杭州正式揭牌"
     },
     {
-      "title": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
-      "link": "https://www.infoq.cn/video/kvEOTD0eJQUIIgpsYs0h?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-02 17:48",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/video/kvEOTD0eJQUIIgpsYs0h?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "link": "https://www.qbitai.com/2026/12/514522.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-02 13:14",
+      "summary": "人类不在，AI先替老马小播（ber）一会儿～"
     }
   ]
 }
