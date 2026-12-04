@@ -1,18 +1,25 @@
 {
   "headline": [
     {
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "link": "https://www.qbitai.com/2026/12/514404.html",
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "link": "https://www.qbitai.com/2026/12/515018.html",
       "source": "qbitai",
-      "pub_date": "2026-12-02 06:22",
-      "summary": "万亿参数，2200 Token/s"
+      "pub_date": "2026-12-04 06:37",
+      "summary": ""
     },
     {
-      "title": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
-      "link": "https://www.infoq.cn/article/4HGKwHHAyGsSEBNufvqk?utm_source=rss&utm_medium=article",
+      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+      "link": "https://www.qbitai.com/2026/12/514860.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-03 13:41",
+      "summary": ""
+    },
+    {
+      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+      "link": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-03 15:33",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/4HGKwHHAyGsSEBNufvqk?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-04 18:11",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     },
     {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -27,70 +34,85 @@
       "source": "openai_blog",
       "pub_date": "2026-12-02 01:05",
       "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
-    },
-    {
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "link": "https://openai.com/business/customer-stories/godaddy",
-      "source": "openai_blog",
-      "pub_date": "2026-12-02 00:00",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
     }
   ],
-  "product": [],
+  "product": [
+    {
+      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+      "link": "https://www.qbitai.com/2026/12/514888.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-04 01:39",
+      "summary": "让认知与“感知行动”高效协作"
+    },
+    {
+      "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+      "link": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-04 13:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    }
+  ],
   "funding": [
     {
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-      "link": "https://www.qbitai.com/2026/12/514400.html",
+      "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+      "link": "https://www.qbitai.com/2026/12/514970.html",
       "source": "qbitai",
-      "pub_date": "2026-12-02 06:04",
-      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地"
+      "pub_date": "2026-12-04 06:29",
+      "summary": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行"
+    },
+    {
+      "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+      "link": "https://www.qbitai.com/2026/12/514932.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-04 06:17",
+      "summary": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资"
     }
   ],
   "research": [],
   "industry": [
     {
       "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-      "link": "https://www.infoq.cn/article/yHz3ss5dLFha1uGTHLq8?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-03 14:49",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/yHz3ss5dLFha1uGTHLq8?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "link": "https://www.qbitai.com/2026/12/514926.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-04 03:57",
+      "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图"
     }
   ],
   "other": [
     {
-      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
-      "link": "https://www.qbitai.com/2026/12/514545.html",
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "link": "https://www.qbitai.com/2026/12/514978.html",
       "source": "qbitai",
-      "pub_date": "2026-12-03 06:41",
-      "summary": "AI数据行业的游戏规则变了"
+      "pub_date": "2026-12-04 06:30",
+      "summary": "全组共用一个AI同事，超丝滑！"
     },
     {
-      "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
-      "link": "https://www.qbitai.com/2026/12/514540.html",
+      "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+      "link": "https://www.qbitai.com/2026/12/514935.html",
       "source": "qbitai",
-      "pub_date": "2026-12-03 06:05",
-      "summary": "魏牌迈向全动力布局"
+      "pub_date": "2026-12-04 06:24",
+      "summary": "2026企业家博鳌论坛系列活动在海南博鳌举行"
     },
     {
-      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
-      "link": "https://www.qbitai.com/2026/12/514531.html",
+      "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+      "link": "https://www.qbitai.com/2026/12/514914.html",
       "source": "qbitai",
-      "pub_date": "2026-12-03 04:59",
-      "summary": "跻身300B量级第一梯队"
+      "pub_date": "2026-12-04 03:23",
+      "summary": "许华哲创业最新交卷"
     },
     {
-      "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
-      "link": "https://www.qbitai.com/2026/12/514527.html",
+      "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+      "link": "https://www.qbitai.com/2026/12/514845.html",
       "source": "qbitai",
-      "pub_date": "2026-12-03 02:25",
-      "summary": "异构智能计算联合实验室在浙江杭州正式揭牌"
+      "pub_date": "2026-12-03 13:39",
+      "summary": "奇点真的存在"
     },
     {
-      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-      "link": "https://www.qbitai.com/2026/12/514522.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-02 13:14",
-      "summary": "人类不在，AI先替老马小播（ber）一会儿～"
+      "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
+      "link": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-04 17:21",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ]
 }
