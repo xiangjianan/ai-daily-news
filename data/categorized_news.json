@@ -62,15 +62,37 @@
       "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。"
     },
     {
-      "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
-      "link": "https://www.qbitai.com/2026/12/515109.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-05 02:55",
-      "summary": "AI解题就像直接抄答案"
+      "title": "用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了",
+      "link": "https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-07 11:53",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
-  "industry": [],
+  "industry": [
+    {
+      "title": "企业自建 AI 应用开发平台，有哪些绕不开的工程问题？",
+      "link": "https://www.infoq.cn/video/Evrd1AiElIereBNsSaNu?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-07 11:52",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/video/Evrd1AiElIereBNsSaNu?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    }
+  ],
   "other": [
+    {
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "link": "https://www.qbitai.com/2026/12/515599.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-06 04:13",
+      "summary": "Agent框架也有苦涩的教训"
+    },
+    {
+      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+      "link": "https://www.qbitai.com/2026/12/515585.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-06 04:01",
+      "summary": "皮衣换成了夹克，没变的是面临的危机。"
+    },
     {
       "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
       "link": "https://www.qbitai.com/2026/12/515552.html",
@@ -91,20 +113,6 @@
       "source": "qbitai",
       "pub_date": "2026-12-05 05:13",
       "summary": "机器的身体可以被丢进火炉，但本事得留下来。"
-    },
-    {
-      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
-      "link": "https://www.qbitai.com/2026/12/515097.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-05 02:22",
-      "summary": "同一块英伟达板子，开源手搓反杀官方TensorRT？"
-    },
-    {
-      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
-      "link": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-05 11:09",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ]
 }
