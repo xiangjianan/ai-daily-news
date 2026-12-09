@@ -8,18 +8,18 @@
       "summary": "87美元搓出复杂3D大作"
     },
     {
-      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
-      "link": "https://www.qbitai.com/2026/12/515891.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-08 01:01",
-      "summary": "做出“影像云平台+大模型”长期运营新模式"
+      "title": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+      "link": "https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-08 16:44",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     },
     {
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "source": "techcrunch_ai",
-      "pub_date": "2026-12-07 15:47",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "openai_blog",
+      "pub_date": "2026-12-08 05:00",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -38,11 +38,25 @@
   ],
   "product": [
     {
+      "title": "千问创作上线HappyWan，首次生成限时免费",
+      "link": "https://www.qbitai.com/2026/12/516091.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-09 02:36",
+      "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan"
+    },
+    {
       "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
       "link": "https://www.qbitai.com/2026/12/515914.html",
       "source": "qbitai",
       "pub_date": "2026-12-08 02:50",
       "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore Identity 正式推出：为 AI Agent 规模化应用提供身份安全保障",
+      "link": "https://www.infoq.cn/article/CaeqbkGbTJ8qbeHOBdeI?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-09 11:31",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/CaeqbkGbTJ8qbeHOBdeI?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "funding": [],
@@ -53,44 +67,51 @@
       "source": "qbitai",
       "pub_date": "2026-12-08 02:51",
       "summary": "45秒直出、70个全模态参考"
+    },
+    {
+      "title": "700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
+      "link": "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-08 18:24",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "industry": [],
   "other": [
+    {
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "link": "https://www.qbitai.com/2026/12/516051.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-08 15:42",
+      "summary": "把中国智算实战经验带向全球"
+    },
+    {
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "link": "https://www.qbitai.com/2026/12/516032.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-08 15:31",
+      "summary": "站到人与AI第一次交换意图的入口"
+    },
+    {
+      "title": "倒计时1天！明天一起MEET2027！",
+      "link": "https://www.qbitai.com/2026/12/515992.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-08 10:33",
+      "summary": "就在明天，不见不散！"
+    },
+    {
+      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+      "link": "https://www.qbitai.com/2026/12/515980.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-08 08:12",
+      "summary": "守护从终端到边缘的核心数据资产"
+    },
     {
       "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
       "link": "https://www.qbitai.com/2026/12/515936.html",
       "source": "qbitai",
       "pub_date": "2026-12-08 02:58",
       "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”"
-    },
-    {
-      "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
-      "link": "https://www.qbitai.com/2026/12/515904.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-08 02:39",
-      "summary": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作"
-    },
-    {
-      "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
-      "link": "https://www.qbitai.com/2026/12/515899.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-08 02:34",
-      "summary": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长"
-    },
-    {
-      "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
-      "link": "https://www.qbitai.com/2026/12/515883.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-08 00:50",
-      "summary": "MiniMax M4还在发力"
-    },
-    {
-      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-      "link": "https://www.qbitai.com/2026/12/515849.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-07 10:21",
-      "summary": "20万用户验证、覆盖29省招录库"
     }
   ]
 }
