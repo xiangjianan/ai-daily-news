@@ -1,42 +1,49 @@
 {
   "headline": [
     {
-      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-      "link": "https://www.qbitai.com/2026/12/515954.html",
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "link": "https://www.qbitai.com/2026/12/516148.html",
       "source": "qbitai",
-      "pub_date": "2026-12-08 05:59",
-      "summary": "87美元搓出复杂3D大作"
+      "pub_date": "2026-12-09 09:03",
+      "summary": "全球大模型代码能力强弱分化明显"
     },
     {
-      "title": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
-      "link": "https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&utm_medium=article",
+      "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+      "link": "https://www.qbitai.com/2026/12/516144.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-09 08:49",
+      "summary": "代码能力专项TOP10 国模仅剩MiniMax M4"
+    },
+    {
+      "title": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+      "link": "https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-08 16:44",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-10 18:41",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     },
     {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "openai_blog",
-      "pub_date": "2026-12-08 05:00",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+      "title": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
+      "link": "https://www.infoq.cn/article/dd9EKWeQLqQYxIRDAJYf?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-10 12:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/dd9EKWeQLqQYxIRDAJYf?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     },
     {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "openai_blog",
-      "pub_date": "2026-12-05 09:00",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
-    },
-    {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "link": "https://openai.com/business/customer-stories/intuit",
-      "source": "openai_blog",
-      "pub_date": "2026-12-03 14:00",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+      "title": "机器人开始自己改代码了！港大罗平团队成功率提升近40%，超越 GPT-6 Astra",
+      "link": "https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-10 08:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "product": [
+    {
+      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+      "link": "https://www.qbitai.com/2026/12/516116.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-09 08:26",
+      "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中"
+    },
     {
       "title": "千问创作上线HappyWan，首次生成限时免费",
       "link": "https://www.qbitai.com/2026/12/516091.html",
@@ -45,73 +52,59 @@
       "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan"
     },
     {
-      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
-      "link": "https://www.qbitai.com/2026/12/515914.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-08 02:50",
-      "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide"
-    },
-    {
-      "title": "Amazon Bedrock AgentCore Identity 正式推出：为 AI Agent 规模化应用提供身份安全保障",
-      "link": "https://www.infoq.cn/article/CaeqbkGbTJ8qbeHOBdeI?utm_source=rss&utm_medium=article",
+      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+      "link": "https://www.infoq.cn/article/ISMkoZNtxhHdZz5YcRG0?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-09 11:31",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/CaeqbkGbTJ8qbeHOBdeI?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-10 14:57",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/ISMkoZNtxhHdZz5YcRG0?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "funding": [],
   "research": [
     {
-      "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
-      "link": "https://www.qbitai.com/2026/12/515917.html",
+      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+      "link": "https://www.qbitai.com/2026/12/516163.html",
       "source": "qbitai",
-      "pub_date": "2026-12-08 02:51",
-      "summary": "45秒直出、70个全模态参考"
-    },
-    {
-      "title": "700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
-      "link": "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-08 18:24",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-09 09:56",
+      "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。"
     }
   ],
   "industry": [],
   "other": [
     {
-      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
-      "link": "https://www.qbitai.com/2026/12/516051.html",
+      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+      "link": "https://www.qbitai.com/2026/12/516225.html",
       "source": "qbitai",
-      "pub_date": "2026-12-08 15:42",
-      "summary": "把中国智算实战经验带向全球"
+      "pub_date": "2026-12-09 15:49",
+      "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。"
     },
     {
-      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
-      "link": "https://www.qbitai.com/2026/12/516032.html",
+      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "link": "https://www.qbitai.com/2026/12/516214.html",
       "source": "qbitai",
-      "pub_date": "2026-12-08 15:31",
-      "summary": "站到人与AI第一次交换意图的入口"
+      "pub_date": "2026-12-09 15:22",
+      "summary": "白菜价满血MiniMax H3"
     },
     {
-      "title": "倒计时1天！明天一起MEET2027！",
-      "link": "https://www.qbitai.com/2026/12/515992.html",
+      "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/516191.html",
       "source": "qbitai",
-      "pub_date": "2026-12-08 10:33",
-      "summary": "就在明天，不见不散！"
+      "pub_date": "2026-12-09 10:24",
+      "summary": "技术闭环始终取决于核心业务场景。"
     },
     {
-      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
-      "link": "https://www.qbitai.com/2026/12/515980.html",
+      "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+      "link": "https://www.qbitai.com/2026/12/516185.html",
       "source": "qbitai",
-      "pub_date": "2026-12-08 08:12",
-      "summary": "守护从终端到边缘的核心数据资产"
+      "pub_date": "2026-12-09 10:02",
+      "summary": "构建智能的前沿，以及用智能去构建的前沿"
     },
     {
-      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-      "link": "https://www.qbitai.com/2026/12/515936.html",
+      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+      "link": "https://www.qbitai.com/2026/12/516096.html",
       "source": "qbitai",
-      "pub_date": "2026-12-08 02:58",
-      "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”"
+      "pub_date": "2026-12-09 06:37",
+      "summary": "MEET2027智能未来大会"
     }
   ]
 }
