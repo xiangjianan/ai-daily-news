@@ -1,18 +1,25 @@
 {
   "headline": [
     {
-      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
-      "link": "https://www.qbitai.com/2026/12/516148.html",
+      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+      "link": "https://www.qbitai.com/2026/12/516393.html",
       "source": "qbitai",
-      "pub_date": "2026-12-09 09:03",
-      "summary": "全球大模型代码能力强弱分化明显"
+      "pub_date": "2026-12-10 08:54",
+      "summary": "触觉训练数据暴涨近10倍"
     },
     {
-      "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
-      "link": "https://www.qbitai.com/2026/12/516144.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-09 08:49",
-      "summary": "代码能力专项TOP10 国模仅剩MiniMax M4"
+      "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+      "link": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-11 14:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    },
+    {
+      "title": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+      "link": "https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-11 11:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     },
     {
       "title": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
@@ -27,29 +34,22 @@
       "source": "infoq",
       "pub_date": "2026-12-10 12:00",
       "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/dd9EKWeQLqQYxIRDAJYf?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    },
-    {
-      "title": "机器人开始自己改代码了！港大罗平团队成功率提升近40%，超越 GPT-6 Astra",
-      "link": "https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-10 08:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "product": [
     {
-      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
-      "link": "https://www.qbitai.com/2026/12/516116.html",
+      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+      "link": "https://www.qbitai.com/2026/12/516326.html",
       "source": "qbitai",
-      "pub_date": "2026-12-09 08:26",
-      "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中"
+      "pub_date": "2026-12-10 07:10",
+      "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组"
     },
     {
-      "title": "千问创作上线HappyWan，首次生成限时免费",
-      "link": "https://www.qbitai.com/2026/12/516091.html",
+      "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
+      "link": "https://www.qbitai.com/2026/12/516312.html",
       "source": "qbitai",
-      "pub_date": "2026-12-09 02:36",
-      "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan"
+      "pub_date": "2026-12-10 06:07",
+      "summary": "一句话，说给全世界听。"
     },
     {
       "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
@@ -60,51 +60,43 @@
     }
   ],
   "funding": [],
-  "research": [
-    {
-      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
-      "link": "https://www.qbitai.com/2026/12/516163.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-09 09:56",
-      "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。"
-    }
-  ],
+  "research": [],
   "industry": [],
   "other": [
     {
-      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-      "link": "https://www.qbitai.com/2026/12/516225.html",
+      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "link": "https://www.qbitai.com/2026/12/516410.html",
       "source": "qbitai",
-      "pub_date": "2026-12-09 15:49",
-      "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。"
+      "pub_date": "2026-12-10 10:39",
+      "summary": "激辩Agent时代"
     },
     {
-      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "link": "https://www.qbitai.com/2026/12/516214.html",
+      "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+      "link": "https://www.qbitai.com/2026/12/516403.html",
       "source": "qbitai",
-      "pub_date": "2026-12-09 15:22",
-      "summary": "白菜价满血MiniMax H3"
+      "pub_date": "2026-12-10 09:09",
+      "summary": "奖金和新股票也暂停了"
     },
     {
-      "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
-      "link": "https://www.qbitai.com/2026/12/516191.html",
+      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+      "link": "https://www.qbitai.com/2026/12/516330.html",
       "source": "qbitai",
-      "pub_date": "2026-12-09 10:24",
-      "summary": "技术闭环始终取决于核心业务场景。"
+      "pub_date": "2026-12-10 07:23",
+      "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办"
     },
     {
-      "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
-      "link": "https://www.qbitai.com/2026/12/516185.html",
+      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+      "link": "https://www.qbitai.com/2026/12/516318.html",
       "source": "qbitai",
-      "pub_date": "2026-12-09 10:02",
-      "summary": "构建智能的前沿，以及用智能去构建的前沿"
+      "pub_date": "2026-12-10 06:13",
+      "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办"
     },
     {
-      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
-      "link": "https://www.qbitai.com/2026/12/516096.html",
+      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+      "link": "https://www.qbitai.com/2026/12/516244.html",
       "source": "qbitai",
-      "pub_date": "2026-12-09 06:37",
-      "summary": "MEET2027智能未来大会"
+      "pub_date": "2026-12-10 03:56",
+      "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了."
     }
   ]
 }
