@@ -1,11 +1,18 @@
 {
   "headline": [
     {
-      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
-      "link": "https://www.qbitai.com/2026/12/516393.html",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "link": "https://www.qbitai.com/2026/12/516713.html",
       "source": "qbitai",
-      "pub_date": "2026-12-10 08:54",
-      "summary": "触觉训练数据暴涨近10倍"
+      "pub_date": "2026-12-12 04:21",
+      "summary": "机器人必须及时应对变化"
+    },
+    {
+      "title": "刚刚，OpenAI被曝解散了数学团队",
+      "link": "https://www.qbitai.com/2026/12/516523.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-11 05:29",
+      "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！"
     },
     {
       "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
@@ -27,29 +34,15 @@
       "source": "infoq",
       "pub_date": "2026-12-10 18:41",
       "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    },
-    {
-      "title": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
-      "link": "https://www.infoq.cn/article/dd9EKWeQLqQYxIRDAJYf?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-10 12:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/dd9EKWeQLqQYxIRDAJYf?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "product": [
     {
-      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-      "link": "https://www.qbitai.com/2026/12/516326.html",
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "link": "https://www.qbitai.com/2026/12/516661.html",
       "source": "qbitai",
-      "pub_date": "2026-12-10 07:10",
-      "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组"
-    },
-    {
-      "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
-      "link": "https://www.qbitai.com/2026/12/516312.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-10 06:07",
-      "summary": "一句话，说给全世界听。"
+      "pub_date": "2026-12-11 14:12",
+      "summary": "两款语音模型，一并放送"
     },
     {
       "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
@@ -61,42 +54,57 @@
   ],
   "funding": [],
   "research": [],
-  "industry": [],
+  "industry": [
+    {
+      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "link": "https://www.qbitai.com/2026/12/516549.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-11 08:31",
+      "summary": "攻坚整机推理、端云协同与内生安全三道关"
+    },
+    {
+      "title": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-12 12:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    }
+  ],
   "other": [
     {
-      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-      "link": "https://www.qbitai.com/2026/12/516410.html",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "link": "https://www.qbitai.com/2026/12/516721.html",
       "source": "qbitai",
-      "pub_date": "2026-12-10 10:39",
-      "summary": "激辩Agent时代"
+      "pub_date": "2026-12-12 06:51",
+      "summary": "纯代码Coding出有声视频"
     },
     {
-      "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
-      "link": "https://www.qbitai.com/2026/12/516403.html",
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "link": "https://www.qbitai.com/2026/12/516705.html",
       "source": "qbitai",
-      "pub_date": "2026-12-10 09:09",
-      "summary": "奖金和新股票也暂停了"
+      "pub_date": "2026-12-12 02:52",
+      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”"
     },
     {
-      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
-      "link": "https://www.qbitai.com/2026/12/516330.html",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "link": "https://www.qbitai.com/2026/12/516677.html",
       "source": "qbitai",
-      "pub_date": "2026-12-10 07:23",
-      "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办"
+      "pub_date": "2026-12-12 02:40",
+      "summary": "把自家生态整闭环了…"
     },
     {
-      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
-      "link": "https://www.qbitai.com/2026/12/516318.html",
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "link": "https://www.qbitai.com/2026/12/516571.html",
       "source": "qbitai",
-      "pub_date": "2026-12-10 06:13",
-      "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办"
+      "pub_date": "2026-12-11 13:53",
+      "summary": "SenseNova Realita"
     },
     {
-      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
-      "link": "https://www.qbitai.com/2026/12/516244.html",
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "link": "https://www.qbitai.com/2026/12/516558.html",
       "source": "qbitai",
-      "pub_date": "2026-12-10 03:56",
-      "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了."
+      "pub_date": "2026-12-11 10:59",
+      "summary": "“部分前沿研究能力超出预期”"
     }
   ]
 }
