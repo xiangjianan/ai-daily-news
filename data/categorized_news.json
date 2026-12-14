@@ -1,6 +1,27 @@
 {
   "headline": [
     {
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "link": "https://www.qbitai.com/2026/12/516837.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-13 06:30",
+      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。"
+    },
+    {
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "link": "https://www.qbitai.com/2026/12/516751.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-13 03:54",
+      "summary": "数学家已验证"
+    },
+    {
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "link": "https://www.qbitai.com/2026/12/516739.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-13 03:52",
+      "summary": "奥特曼：OpenAI彻底回来了"
+    },
+    {
       "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
       "link": "https://www.qbitai.com/2026/12/516713.html",
       "source": "qbitai",
@@ -8,69 +29,62 @@
       "summary": "机器人必须及时应对变化"
     },
     {
-      "title": "刚刚，OpenAI被曝解散了数学团队",
-      "link": "https://www.qbitai.com/2026/12/516523.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-11 05:29",
-      "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！"
-    },
-    {
-      "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
-      "link": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&utm_medium=article",
+      "title": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+      "link": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-11 14:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    },
-    {
-      "title": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
-      "link": "https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-11 11:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    },
-    {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "techcrunch_ai",
-      "pub_date": "2026-12-12 18:00",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A"
+      "pub_date": "2026-12-14 16:31",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "product": [
     {
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "link": "https://www.qbitai.com/2026/12/516661.html",
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "link": "https://www.qbitai.com/2026/12/516918.html",
       "source": "qbitai",
-      "pub_date": "2026-12-11 14:12",
-      "summary": "两款语音模型，一并放送"
+      "pub_date": "2026-12-13 14:40",
+      "summary": "如何组织智能成为关键命题"
     },
     {
-      "title": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
-      "link": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&utm_medium=article",
+      "title": "亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证",
+      "link": "https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-13 10:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-14 15:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "funding": [],
-  "research": [],
-  "industry": [
+  "research": [
     {
-      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-      "link": "https://www.qbitai.com/2026/12/516549.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-11 08:31",
-      "summary": "攻坚整机推理、端云协同与内生安全三道关"
-    },
-    {
-      "title": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
-      "link": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&utm_medium=article",
+      "title": "“人机协作还不如 AI 单干？”微软亚洲研究院重新思考 Agent 时代的人机分工",
+      "link": "https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-12 12:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-14 10:27",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
+  "industry": [],
   "other": [
+    {
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/516805.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-13 14:35",
+      "summary": "量子计算将以“双指数规律”增长"
+    },
+    {
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/516849.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-13 06:52",
+      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。"
+    },
+    {
+      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+      "link": "https://www.qbitai.com/2026/12/516815.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-13 04:00",
+      "summary": "“AI时代的奈飞正在冉冉升起”"
+    },
     {
       "title": "Qwen-SVG离大谱，连声音都能Coding了",
       "link": "https://www.qbitai.com/2026/12/516721.html",
@@ -84,27 +98,6 @@
       "source": "qbitai",
       "pub_date": "2026-12-12 02:52",
       "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”"
-    },
-    {
-      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-      "link": "https://www.qbitai.com/2026/12/516677.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-12 02:40",
-      "summary": "把自家生态整闭环了…"
-    },
-    {
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "link": "https://www.qbitai.com/2026/12/516571.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-11 13:53",
-      "summary": "SenseNova Realita"
-    },
-    {
-      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-      "link": "https://www.qbitai.com/2026/12/516558.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-11 10:59",
-      "summary": "“部分前沿研究能力超出预期”"
     }
   ]
 }
