@@ -1,32 +1,18 @@
 {
   "headline": [
     {
-      "title": "OpenAI证明π与e代数独立，只用21页",
-      "link": "https://www.qbitai.com/2026/12/516837.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-13 06:30",
-      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。"
+      "title": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+      "link": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-15 20:24",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     },
     {
-      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
-      "link": "https://www.qbitai.com/2026/12/516751.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-13 03:54",
-      "summary": "数学家已验证"
-    },
-    {
-      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
-      "link": "https://www.qbitai.com/2026/12/516739.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-13 03:52",
-      "summary": "奥特曼：OpenAI彻底回来了"
-    },
-    {
-      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-      "link": "https://www.qbitai.com/2026/12/516713.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-12 04:21",
-      "summary": "机器人必须及时应对变化"
+      "title": "OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元",
+      "link": "https://www.infoq.cn/article/iJ1UacFFpObTVAHNzwKm?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-15 14:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/iJ1UacFFpObTVAHNzwKm?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     },
     {
       "title": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
@@ -34,70 +20,106 @@
       "source": "infoq",
       "pub_date": "2026-12-14 16:31",
       "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    },
+    {
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "techcrunch_ai",
+      "pub_date": "2026-12-14 19:38",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "openai_blog",
+      "pub_date": "2026-12-14 20:00",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
     }
   ],
   "product": [
     {
-      "title": "2026年度AI十大趋势发布｜量子位智库",
-      "link": "https://www.qbitai.com/2026/12/516918.html",
+      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+      "link": "https://www.qbitai.com/2026/12/517161.html",
       "source": "qbitai",
-      "pub_date": "2026-12-13 14:40",
-      "summary": "如何组织智能成为关键命题"
+      "pub_date": "2026-12-14 07:20",
+      "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。"
     },
     {
-      "title": "亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证",
-      "link": "https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-14 15:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    }
-  ],
-  "funding": [],
-  "research": [
+      "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
+      "link": "https://www.qbitai.com/2026/12/517110.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-14 06:40",
+      "summary": "告别Session牢笼"
+    },
     {
-      "title": "“人机协作还不如 AI 单干？”微软亚洲研究院重新思考 Agent 时代的人机分工",
-      "link": "https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-14 10:27",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "title": "即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待",
+      "link": "https://www.qbitai.com/2026/12/517024.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-14 04:36",
+      "summary": "短剧与影像创作，持续拓展新的表达空间。创作者期待更顺畅的工作方式，把重心更多留给故事与画面本身。"
     }
   ],
-  "industry": [],
+  "funding": [
+    {
+      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+      "link": "https://www.qbitai.com/2026/12/517193.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-14 07:27",
+      "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资"
+    }
+  ],
+  "research": [],
+  "industry": [
+    {
+      "title": "ToolCall 不是授权：工具型 Agent 执行边界的工程化落地｜AICon北京",
+      "link": "https://www.infoq.cn/article/5igVpV8F7lXED71fRVYC?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-15 18:58",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/5igVpV8F7lXED71fRVYC?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    },
+    {
+      "title": "AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk",
+      "link": "https://www.infoq.cn/video/l5Qr8RL5whCJg0QuPD5r?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-14 18:38",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/video/l5Qr8RL5whCJg0QuPD5r?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    }
+  ],
   "other": [
     {
-      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
-      "link": "https://www.qbitai.com/2026/12/516805.html",
+      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "link": "https://www.qbitai.com/2026/12/517230.html",
       "source": "qbitai",
-      "pub_date": "2026-12-13 14:35",
-      "summary": "量子计算将以“双指数规律”增长"
+      "pub_date": "2026-12-14 08:29",
+      "summary": "调库侠的尽头是手搓算子"
     },
     {
-      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
-      "link": "https://www.qbitai.com/2026/12/516849.html",
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "link": "https://www.qbitai.com/2026/12/517224.html",
       "source": "qbitai",
-      "pub_date": "2026-12-13 06:52",
-      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。"
+      "pub_date": "2026-12-14 07:38",
+      "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。"
     },
     {
-      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
-      "link": "https://www.qbitai.com/2026/12/516815.html",
+      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+      "link": "https://www.qbitai.com/2026/12/517194.html",
       "source": "qbitai",
-      "pub_date": "2026-12-13 04:00",
-      "summary": "“AI时代的奈飞正在冉冉升起”"
+      "pub_date": "2026-12-14 07:28",
+      "summary": "“智效比”是模型落地的关键"
     },
     {
-      "title": "Qwen-SVG离大谱，连声音都能Coding了",
-      "link": "https://www.qbitai.com/2026/12/516721.html",
+      "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/517135.html",
       "source": "qbitai",
-      "pub_date": "2026-12-12 06:51",
-      "summary": "纯代码Coding出有声视频"
+      "pub_date": "2026-12-14 07:10",
+      "summary": "Infra要从GPU Maxxing转向Token Maxxing"
     },
     {
-      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
-      "link": "https://www.qbitai.com/2026/12/516705.html",
+      "title": "华为托举，玛莎拉蒂借“尊界”重新豪华",
+      "link": "https://www.qbitai.com/2026/12/517059.html",
       "source": "qbitai",
-      "pub_date": "2026-12-12 02:52",
-      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”"
+      "pub_date": "2026-12-14 06:10",
+      "summary": "新车国内直接挂“尊界”标"
     }
   ]
 }
