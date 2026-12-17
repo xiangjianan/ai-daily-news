@@ -1,69 +1,82 @@
 {
   "headline": [
     {
-      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-      "link": "https://www.qbitai.com/2026/12/517336.html",
+      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "link": "https://www.qbitai.com/2026/12/517519.html",
       "source": "qbitai",
-      "pub_date": "2026-12-15 08:30",
-      "summary": "真机闭环决策迈入亚秒级"
+      "pub_date": "2026-12-16 01:45",
+      "summary": "怎么开的？没准你也能自己搓一个"
     },
     {
-      "title": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
-      "link": "https://www.infoq.cn/article/5TAfKk3ND09KmIfJD7uf?utm_source=rss&utm_medium=article",
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "link": "https://www.qbitai.com/2026/12/517511.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-16 01:18",
+      "summary": "“每瓦吞吐量就是收入。”"
+    },
+    {
+      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+      "link": "https://www.qbitai.com/2026/12/517503.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-16 00:30",
+      "summary": "重塑算力分配"
+    },
+    {
+      "title": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+      "link": "https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-16 13:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/5TAfKk3ND09KmIfJD7uf?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-17 10:36",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     },
     {
-      "title": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
-      "link": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&utm_medium=article",
+      "title": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+      "link": "https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-15 20:24",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    },
-    {
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "source": "techcrunch_ai",
-      "pub_date": "2026-12-15 23:35",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
-    },
-    {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "openai_blog",
-      "pub_date": "2026-12-14 20:00",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+      "pub_date": "2026-12-17 10:26",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "product": [
     {
-      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
-      "link": "https://www.qbitai.com/2026/12/517377.html",
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "link": "https://www.qbitai.com/2026/12/517531.html",
       "source": "qbitai",
-      "pub_date": "2026-12-15 09:41",
-      "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。"
+      "pub_date": "2026-12-16 07:33",
+      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1"
     },
     {
-      "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
-      "link": "https://www.qbitai.com/2026/12/517293.html",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "link": "https://www.qbitai.com/2026/12/517527.html",
       "source": "qbitai",
-      "pub_date": "2026-12-15 04:17",
-      "summary": "Param3DBench：面向编程智能体的参数化三维资产评测体系"
+      "pub_date": "2026-12-16 07:17",
+      "summary": "多场景交互AI硬件解决方案发布"
     }
   ],
   "funding": [],
-  "research": [
-    {
-      "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
-      "link": "https://www.qbitai.com/2026/12/517263.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-15 01:58",
-      "summary": "AI动作戏迈入专业影视级"
-    }
-  ],
+  "research": [],
   "industry": [],
   "other": [
+    {
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "link": "https://www.qbitai.com/2026/12/517567.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-16 10:43",
+      "summary": "用上了5年前的芯片"
+    },
+    {
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "link": "https://www.qbitai.com/2026/12/517585.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-16 10:42",
+      "summary": "早4个月的RabbitVis：能拆122层，还省一半钱"
+    },
+    {
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "link": "https://www.qbitai.com/2026/12/517538.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-16 09:43",
+      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。"
+    },
     {
       "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
       "link": "https://www.qbitai.com/2026/12/517454.html",
@@ -77,27 +90,6 @@
       "source": "qbitai",
       "pub_date": "2026-12-15 11:05",
       "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。"
-    },
-    {
-      "title": "国产超节点，“旗舰”来了！",
-      "link": "https://www.qbitai.com/2026/12/517388.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-15 10:59",
-      "summary": "单柜192卡全互连"
-    },
-    {
-      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-      "link": "https://www.qbitai.com/2026/12/517350.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-15 08:49",
-      "summary": ""
-    },
-    {
-      "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
-      "link": "https://www.qbitai.com/2026/12/517316.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-15 07:36",
-      "summary": "刚官宣超亿元融资就交卷"
     }
   ]
 }
