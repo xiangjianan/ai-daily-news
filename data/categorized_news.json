@@ -1,95 +1,125 @@
 {
   "headline": [
     {
-      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
-      "link": "https://www.qbitai.com/2026/12/517519.html",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "link": "https://www.qbitai.com/2026/12/517805.html",
       "source": "qbitai",
-      "pub_date": "2026-12-16 01:45",
-      "summary": "怎么开的？没准你也能自己搓一个"
+      "pub_date": "2026-12-17 10:54",
+      "summary": "国产算力生态迎来新变量"
     },
     {
-      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
-      "link": "https://www.qbitai.com/2026/12/517511.html",
+      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+      "link": "https://www.qbitai.com/2026/12/517765.html",
       "source": "qbitai",
-      "pub_date": "2026-12-16 01:18",
-      "summary": "“每瓦吞吐量就是收入。”"
+      "pub_date": "2026-12-17 09:34",
+      "summary": ""
     },
     {
-      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
-      "link": "https://www.qbitai.com/2026/12/517503.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-16 00:30",
-      "summary": "重塑算力分配"
-    },
-    {
-      "title": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
-      "link": "https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&utm_medium=article",
+      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "link": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-17 10:36",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-17 23:39",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     },
     {
-      "title": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
-      "link": "https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&utm_medium=article",
+      "title": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
+      "link": "https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-17 10:26",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-17 13:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    },
+    {
+      "title": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+      "link": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-17 12:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "product": [
     {
-      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
-      "link": "https://www.qbitai.com/2026/12/517531.html",
+      "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+      "link": "https://www.qbitai.com/2026/12/517693.html",
       "source": "qbitai",
-      "pub_date": "2026-12-16 07:33",
-      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1"
+      "pub_date": "2026-12-17 06:04",
+      "summary": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子"
     },
     {
-      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
-      "link": "https://www.qbitai.com/2026/12/517527.html",
+      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+      "link": "https://www.qbitai.com/2026/12/517675.html",
       "source": "qbitai",
-      "pub_date": "2026-12-16 07:17",
-      "summary": "多场景交互AI硬件解决方案发布"
+      "pub_date": "2026-12-17 03:24",
+      "summary": "内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%"
+    },
+    {
+      "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+      "link": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-17 20:16",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "funding": [],
-  "research": [],
-  "industry": [],
+  "research": [
+    {
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "link": "https://www.qbitai.com/2026/12/517821.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-17 11:48",
+      "summary": "24小时AI自主科研系统，完全开源"
+    }
+  ],
+  "industry": [
+    {
+      "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+      "link": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-17 20:23",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    },
+    {
+      "title": "谷歌扩展了 AI Studio，以支持基于 Firebase 的全栈 Android 应用",
+      "link": "https://www.infoq.cn/article/TTdu9ZJfBROHaem233aN?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-17 14:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/TTdu9ZJfBROHaem233aN?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    }
+  ],
   "other": [
     {
-      "title": "李连杰，已经在用Seedance 2.6了！",
-      "link": "https://www.qbitai.com/2026/12/517567.html",
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "link": "https://www.qbitai.com/2026/12/517829.html",
       "source": "qbitai",
-      "pub_date": "2026-12-16 10:43",
-      "summary": "用上了5年前的芯片"
+      "pub_date": "2026-12-17 11:50",
+      "summary": "跨本体跨任务零样本泛化"
     },
     {
-      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
-      "link": "https://www.qbitai.com/2026/12/517585.html",
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "link": "https://www.qbitai.com/2026/12/517786.html",
       "source": "qbitai",
-      "pub_date": "2026-12-16 10:42",
-      "summary": "早4个月的RabbitVis：能拆122层，还省一半钱"
+      "pub_date": "2026-12-17 10:00",
+      "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地"
     },
     {
-      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-      "link": "https://www.qbitai.com/2026/12/517538.html",
+      "title": "AIROB消费级四足机器人Brio首次公开亮相",
+      "link": "https://www.qbitai.com/2026/12/517780.html",
       "source": "qbitai",
-      "pub_date": "2026-12-16 09:43",
-      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。"
+      "pub_date": "2026-12-17 09:49",
+      "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相"
     },
     {
-      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-      "link": "https://www.qbitai.com/2026/12/517454.html",
+      "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
+      "link": "https://www.qbitai.com/2026/12/517698.html",
       "source": "qbitai",
-      "pub_date": "2026-12-15 13:06",
-      "summary": "商汤SenseNova 6.9 Flash"
+      "pub_date": "2026-12-17 07:50",
+      "summary": "亚马逊云科技提出「纵深信任」"
     },
     {
-      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-      "link": "https://www.qbitai.com/2026/12/517395.html",
+      "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
+      "link": "https://www.qbitai.com/2026/12/517687.html",
       "source": "qbitai",
-      "pub_date": "2026-12-15 11:05",
-      "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。"
+      "pub_date": "2026-12-17 05:39",
+      "summary": "AI 搜索产品 AnySearch 宣布代码搜索能力全面升级"
     }
   ]
 }
