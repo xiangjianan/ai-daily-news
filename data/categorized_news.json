@@ -8,13 +8,6 @@
       "summary": "国产算力生态迎来新变量"
     },
     {
-      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-      "link": "https://www.qbitai.com/2026/12/517765.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-17 09:34",
-      "summary": ""
-    },
-    {
       "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
       "link": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
       "source": "infoq",
@@ -29,27 +22,27 @@
       "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     },
     {
-      "title": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
-      "link": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-17 12:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "techcrunch_ai",
+      "pub_date": "2026-12-18 20:48",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode"
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "techcrunch_ai",
+      "pub_date": "2026-12-18 16:00",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
     }
   ],
   "product": [
     {
-      "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
-      "link": "https://www.qbitai.com/2026/12/517693.html",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "link": "https://www.qbitai.com/2026/12/517972.html",
       "source": "qbitai",
-      "pub_date": "2026-12-17 06:04",
-      "summary": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子"
-    },
-    {
-      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
-      "link": "https://www.qbitai.com/2026/12/517675.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-17 03:24",
-      "summary": "内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%"
+      "pub_date": "2026-12-18 13:33",
+      "summary": "大Bench理论是对的"
     },
     {
       "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
@@ -87,39 +80,39 @@
   ],
   "other": [
     {
-      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-      "link": "https://www.qbitai.com/2026/12/517829.html",
+      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+      "link": "https://www.qbitai.com/2026/12/517984.html",
       "source": "qbitai",
-      "pub_date": "2026-12-17 11:50",
-      "summary": "跨本体跨任务零样本泛化"
+      "pub_date": "2026-12-18 14:40",
+      "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一"
     },
     {
-      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-      "link": "https://www.qbitai.com/2026/12/517786.html",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "link": "https://www.qbitai.com/2026/12/517873.html",
       "source": "qbitai",
-      "pub_date": "2026-12-17 10:00",
-      "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地"
+      "pub_date": "2026-12-18 09:38",
+      "summary": ""
     },
     {
-      "title": "AIROB消费级四足机器人Brio首次公开亮相",
-      "link": "https://www.qbitai.com/2026/12/517780.html",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "link": "https://www.qbitai.com/2026/12/517876.html",
       "source": "qbitai",
-      "pub_date": "2026-12-17 09:49",
-      "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相"
+      "pub_date": "2026-12-18 09:38",
+      "summary": "Livo要做仿生大脑。"
     },
     {
-      "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
-      "link": "https://www.qbitai.com/2026/12/517698.html",
+      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "link": "https://www.qbitai.com/2026/12/517864.html",
       "source": "qbitai",
-      "pub_date": "2026-12-17 07:50",
-      "summary": "亚马逊云科技提出「纵深信任」"
+      "pub_date": "2026-12-18 09:32",
+      "summary": "还是算力的问题"
     },
     {
-      "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
-      "link": "https://www.qbitai.com/2026/12/517687.html",
+      "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+      "link": "https://www.qbitai.com/2026/12/517852.html",
       "source": "qbitai",
-      "pub_date": "2026-12-17 05:39",
-      "summary": "AI 搜索产品 AnySearch 宣布代码搜索能力全面升级"
+      "pub_date": "2026-12-18 00:55",
+      "summary": "还能兼容92号汽油"
     }
   ]
 }
