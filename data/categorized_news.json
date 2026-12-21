@@ -1,53 +1,60 @@
 {
   "headline": [
     {
+      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "link": "https://www.qbitai.com/2026/12/518072.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-20 12:53",
+      "summary": "俄罗斯方块专治顶级AI"
+    },
+    {
+      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "link": "https://www.qbitai.com/2026/12/518024.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-20 12:47",
+      "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员"
+    },
+    {
+      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "link": "https://www.qbitai.com/2026/12/518027.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-20 09:23",
+      "summary": "科学大模型正在突破人类感知极限"
+    },
+    {
+      "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+      "link": "https://www.qbitai.com/2026/12/518018.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-20 07:02",
+      "summary": "A社禁止外人用Claude研究预训练，自家模型却不受限"
+    },
+    {
       "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
       "link": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
       "source": "infoq",
       "pub_date": "2026-12-17 23:39",
       "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "techcrunch_ai",
-      "pub_date": "2026-12-19 20:05",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "techcrunch_ai",
-      "pub_date": "2026-12-18 20:48",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "techcrunch_ai",
-      "pub_date": "2026-12-18 16:00",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
-    },
-    {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "link": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source": "openai_blog",
-      "pub_date": "2026-12-18 08:00",
-      "summary": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>"
     }
   ],
-  "product": [
-    {
-      "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
-      "link": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-17 20:16",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    }
-  ],
+  "product": [],
   "funding": [],
-  "research": [],
+  "research": [
+    {
+      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+      "link": "https://www.qbitai.com/2026/12/518022.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-20 07:11",
+      "summary": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！"
+    }
+  ],
   "industry": [
+    {
+      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+      "link": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-20 15:33",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    },
     {
       "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
       "link": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article",
@@ -58,39 +65,39 @@
   ],
   "other": [
     {
-      "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
-      "link": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-19 15:54",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/518200.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-20 13:21",
+      "summary": "模型与硬件的协同边界，正在被重新定义"
     },
     {
-      "title": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
-      "link": "https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-19 15:25",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "link": "https://www.qbitai.com/2026/12/518186.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-20 13:10",
+      "summary": "从算得更少转向硬件代价最小"
     },
     {
-      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
-      "link": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-19 11:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+      "link": "https://www.qbitai.com/2026/12/518025.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-20 09:19",
+      "summary": "一方客厅养一方机器人，专治买完吃灰"
     },
     {
-      "title": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
-      "link": "https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-18 14:31",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+      "link": "https://www.qbitai.com/2026/12/518015.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-20 07:04",
+      "summary": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。"
     },
     {
-      "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
-      "link": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-18 12:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "link": "https://www.qbitai.com/2026/12/518011.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-19 15:59",
+      "summary": "想成为死前发财的游戏界梵高。"
     }
   ]
 }
