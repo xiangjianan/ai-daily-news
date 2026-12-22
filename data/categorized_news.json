@@ -1,103 +1,80 @@
 {
   "headline": [
     {
-      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
-      "link": "https://www.qbitai.com/2026/12/518072.html",
+      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "link": "https://www.qbitai.com/2026/12/518477.html",
       "source": "qbitai",
-      "pub_date": "2026-12-20 12:53",
-      "summary": "俄罗斯方块专治顶级AI"
+      "pub_date": "2026-12-22 00:34",
+      "summary": "圣诞额度最高翻倍"
     },
     {
-      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-      "link": "https://www.qbitai.com/2026/12/518024.html",
+      "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+      "link": "https://www.qbitai.com/2026/12/518294.html",
       "source": "qbitai",
-      "pub_date": "2026-12-20 12:47",
-      "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员"
+      "pub_date": "2026-12-21 08:12",
+      "summary": "五款Agent中仅一款通过率超50%"
     },
     {
-      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-      "link": "https://www.qbitai.com/2026/12/518027.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-20 09:23",
-      "summary": "科学大模型正在突破人类感知极限"
-    },
-    {
-      "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
-      "link": "https://www.qbitai.com/2026/12/518018.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-20 07:02",
-      "summary": "A社禁止外人用Claude研究预训练，自家模型却不受限"
-    },
-    {
-      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
-      "link": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
+      "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
+      "link": "https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-17 23:39",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-22 10:02",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    },
+    {
+      "title": "谷歌 AI 大地震内幕曝光：布林开会分算力，Gemini 三位技术负责人一个都没来，后来一个都没留下",
+      "link": "https://www.infoq.cn/article/csTVArQW6fRJZY6gIGps?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-21 13:37",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/csTVArQW6fRJZY6gIGps?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "techcrunch_ai",
+      "pub_date": "2026-12-21 21:35",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
     }
   ],
   "product": [],
   "funding": [],
-  "research": [
-    {
-      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
-      "link": "https://www.qbitai.com/2026/12/518022.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-20 07:11",
-      "summary": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！"
-    }
-  ],
-  "industry": [
-    {
-      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
-      "link": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-20 15:33",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    },
-    {
-      "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
-      "link": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-17 20:23",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    }
-  ],
+  "research": [],
+  "industry": [],
   "other": [
     {
-      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
-      "link": "https://www.qbitai.com/2026/12/518200.html",
+      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+      "link": "https://www.qbitai.com/2026/12/518584.html",
       "source": "qbitai",
-      "pub_date": "2026-12-20 13:21",
-      "summary": "模型与硬件的协同边界，正在被重新定义"
+      "pub_date": "2026-12-22 01:43",
+      "summary": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。"
     },
     {
-      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-      "link": "https://www.qbitai.com/2026/12/518186.html",
+      "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+      "link": "https://www.qbitai.com/2026/12/518576.html",
       "source": "qbitai",
-      "pub_date": "2026-12-20 13:10",
-      "summary": "从算得更少转向硬件代价最小"
+      "pub_date": "2026-12-22 01:33",
+      "summary": "座舱和辅助驾驶，各配一套VLA"
     },
     {
-      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
-      "link": "https://www.qbitai.com/2026/12/518025.html",
+      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+      "link": "https://www.qbitai.com/2026/12/518444.html",
       "source": "qbitai",
-      "pub_date": "2026-12-20 09:19",
-      "summary": "一方客厅养一方机器人，专治买完吃灰"
+      "pub_date": "2026-12-21 18:42",
+      "summary": "“把AI当外挂换不来生产力”"
     },
     {
-      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
-      "link": "https://www.qbitai.com/2026/12/518015.html",
+      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+      "link": "https://www.qbitai.com/2026/12/518393.html",
       "source": "qbitai",
-      "pub_date": "2026-12-20 07:04",
-      "summary": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。"
+      "pub_date": "2026-12-21 18:26",
+      "summary": "聚焦物理世界感知和本体控制"
     },
     {
-      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-      "link": "https://www.qbitai.com/2026/12/518011.html",
+      "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+      "link": "https://www.qbitai.com/2026/12/518369.html",
       "source": "qbitai",
-      "pub_date": "2026-12-19 15:59",
-      "summary": "想成为死前发财的游戏界梵高。"
+      "pub_date": "2026-12-21 10:55",
+      "summary": "不懂专业编程，也能用代码拍出商业级广告和CG感大片"
     }
   ]
 }
