@@ -1,124 +1,131 @@
 {
   "headline": [
     {
-      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
-      "link": "https://www.qbitai.com/2026/12/518952.html",
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "link": "https://www.qbitai.com/2026/12/519354.html",
       "source": "qbitai",
-      "pub_date": "2026-12-23 05:21",
-      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
+      "pub_date": "2026-12-25 01:13",
+      "summary": "17个Agent，自己把婚结了、娃养了"
     },
     {
-      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
-      "link": "https://www.qbitai.com/2026/12/518900.html",
+      "title": "Claude Code之父自曝已告别命令行",
+      "link": "https://www.qbitai.com/2026/12/519147.html",
       "source": "qbitai",
-      "pub_date": "2026-12-23 00:07",
-      "summary": "“已经一年没手写代码了”"
+      "pub_date": "2026-12-24 07:39",
+      "summary": "95%任务在云端运行"
     },
     {
-      "title": "大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
-      "link": "https://www.infoq.cn/article/Sau6ARSdB3HhOWe5jEzE?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-23 15:42",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/Sau6ARSdB3HhOWe5jEzE?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "link": "https://www.qbitai.com/2026/12/519232.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-24 06:59",
+      "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。"
     },
     {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+      "link": "https://www.qbitai.com/2026/12/519214.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-24 06:45",
+      "summary": ""
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "source": "techcrunch_ai",
-      "pub_date": "2026-12-23 18:51",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e"
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "source": "techcrunch_ai",
-      "pub_date": "2026-12-21 21:35",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+      "pub_date": "2026-12-24 22:32",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
     }
   ],
   "product": [
     {
-      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-      "link": "https://www.qbitai.com/2026/12/519067.html",
+      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+      "link": "https://www.qbitai.com/2026/12/519330.html",
       "source": "qbitai",
-      "pub_date": "2026-12-23 10:32",
-      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度"
+      "pub_date": "2026-12-24 10:35",
+      "summary": "12月23日，海信举办以“致敬电影&#038;游戏发烧友”为主题的2027年度新品发布会"
+    },
+    {
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "link": "https://www.qbitai.com/2026/12/519301.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-24 09:07",
+      "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进"
     }
   ],
   "funding": [],
   "research": [],
   "industry": [
     {
-      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-      "link": "https://www.qbitai.com/2026/12/519073.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-23 14:10",
-      "summary": "从数据基座到统一训练，让具身模型更快跑起来"
-    },
-    {
-      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-      "link": "https://www.qbitai.com/2026/12/519046.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-23 06:35",
-      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
-    },
-    {
-      "title": "AI人才培养实效，听企业说｜一月孵化50+落地级AI应用，某头部互联网公司的AI人才培养答卷藏在一场内部创新大赛里",
-      "link": "https://www.infoq.cn/article/IZ65ce9PmI7pFefRUebh?utm_source=rss&utm_medium=article",
+      "title": "从试点到价值兑现：2026年企业AI落地的五大关键转向",
+      "link": "https://www.infoq.cn/article/KDjuqv4AzdbJIflaiMyX?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-24 11:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/IZ65ce9PmI7pFefRUebh?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-25 09:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/KDjuqv4AzdbJIflaiMyX?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     },
     {
-      "title": "AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动",
-      "link": "https://www.infoq.cn/article/DfofolV2FLrIJRLGOqW8?utm_source=rss&utm_medium=article",
+      "title": "产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例",
+      "link": "https://www.infoq.cn/article/PmFtzLILdKooX0x5FYUf?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-24 10:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/DfofolV2FLrIJRLGOqW8?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-25 08:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/PmFtzLILdKooX0x5FYUf?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     },
     {
-      "title": "近九成企业已在用 AI，规模化的为什么仍是少数？｜2026 AI 落地复盘",
-      "link": "https://www.infoq.cn/article/0SpjRgmmKuNKhDKIINKG?utm_source=rss&utm_medium=article",
+      "title": "管AI像带团队：一个内容主编的五层AI工作法｜企业AI应用场景案例",
+      "link": "https://www.infoq.cn/article/I3bSOeehIV0fRuf57fOF?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-23 16:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/0SpjRgmmKuNKhDKIINKG?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-24 17:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/I3bSOeehIV0fRuf57fOF?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    },
+    {
+      "title": "测了5套Skills、调了十几次提示词：ToB售前的专业，怎样被AI放大｜企业AI应用场景案例",
+      "link": "https://www.infoq.cn/article/xzOlUs0Gl76uEBkW27d3?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-24 16:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/xzOlUs0Gl76uEBkW27d3?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    },
+    {
+      "title": "平台建好了，员工却不会用？企业 AI 落地如何发挥长效价值？",
+      "link": "https://www.infoq.cn/article/cockclhIW8waaRCxvdVk?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-24 15:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/cockclhIW8waaRCxvdVk?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "other": [
     {
-      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
-      "link": "https://www.qbitai.com/2026/12/519021.html",
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "link": "https://www.qbitai.com/2026/12/519324.html",
       "source": "qbitai",
-      "pub_date": "2026-12-23 05:52",
-      "summary": "李开复2027最新AI认知分享。"
+      "pub_date": "2026-12-24 09:46",
+      "summary": "亮出中国版“AI联合科学家”"
     },
     {
-      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
-      "link": "https://www.qbitai.com/2026/12/518985.html",
+      "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+      "link": "https://www.qbitai.com/2026/12/519293.html",
       "source": "qbitai",
-      "pub_date": "2026-12-23 05:39",
-      "summary": ""
+      "pub_date": "2026-12-24 08:09",
+      "summary": "售价20万元一台"
     },
     {
-      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
-      "link": "https://www.qbitai.com/2026/12/518946.html",
+      "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
+      "link": "https://www.qbitai.com/2026/12/519165.html",
       "source": "qbitai",
-      "pub_date": "2026-12-23 04:53",
-      "summary": "虚拟细胞研发的新药正式进入人体试验阶段。"
+      "pub_date": "2026-12-24 04:46",
+      "summary": "AI办公四强浮出水面。"
     },
     {
-      "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
-      "link": "https://www.qbitai.com/2026/12/518942.html",
+      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+      "link": "https://www.qbitai.com/2026/12/519077.html",
       "source": "qbitai",
-      "pub_date": "2026-12-23 04:46",
-      "summary": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会"
+      "pub_date": "2026-12-24 04:05",
+      "summary": "通用AI的工业化改造"
     },
     {
-      "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
-      "link": "https://www.qbitai.com/2026/12/518892.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-22 23:38",
-      "summary": "目标将入轨成本打下99%"
+      "title": "别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南",
+      "link": "https://www.infoq.cn/article/eoMAXiYjdWvQ1Af5WlcN?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-25 10:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/eoMAXiYjdWvQ1Af5WlcN?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ]
 }
