@@ -1,131 +1,103 @@
 {
   "headline": [
     {
-      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-      "link": "https://www.qbitai.com/2026/12/519354.html",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "link": "https://www.qbitai.com/2026/12/519593.html",
       "source": "qbitai",
-      "pub_date": "2026-12-25 01:13",
-      "summary": "17个Agent，自己把婚结了、娃养了"
+      "pub_date": "2026-12-26 01:57",
+      "summary": "Claude此前就被质疑故意搞砸AI研究"
     },
     {
-      "title": "Claude Code之父自曝已告别命令行",
-      "link": "https://www.qbitai.com/2026/12/519147.html",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "link": "https://www.qbitai.com/2026/12/519541.html",
       "source": "qbitai",
-      "pub_date": "2026-12-24 07:39",
-      "summary": "95%任务在云端运行"
+      "pub_date": "2026-12-26 01:53",
+      "summary": "6.3 Astra薅羊毛，薅了个寂寞"
     },
     {
-      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
-      "link": "https://www.qbitai.com/2026/12/519232.html",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "link": "https://www.qbitai.com/2026/12/519501.html",
       "source": "qbitai",
-      "pub_date": "2026-12-24 06:59",
-      "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。"
-    },
-    {
-      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-      "link": "https://www.qbitai.com/2026/12/519214.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-24 06:45",
+      "pub_date": "2026-12-25 07:33",
       "summary": ""
     },
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "techcrunch_ai",
-      "pub_date": "2026-12-24 22:32",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "link": "https://www.qbitai.com/2026/12/519486.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-25 07:27",
+      "summary": "Adam之父也差点丢饭碗"
+    },
+    {
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "link": "https://www.qbitai.com/2026/12/519396.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-25 03:44",
+      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1"
     }
   ],
   "product": [
     {
-      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
-      "link": "https://www.qbitai.com/2026/12/519330.html",
+      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "link": "https://www.qbitai.com/2026/12/519436.html",
       "source": "qbitai",
-      "pub_date": "2026-12-24 10:35",
-      "summary": "12月23日，海信举办以“致敬电影&#038;游戏发烧友”为主题的2027年度新品发布会"
+      "pub_date": "2026-12-25 06:04",
+      "summary": "模型、MCP、Agent三大网关合一"
     },
     {
-      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-      "link": "https://www.qbitai.com/2026/12/519301.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-24 09:07",
-      "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进"
+      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "link": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-26 10:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "funding": [],
   "research": [],
   "industry": [
     {
-      "title": "从试点到价值兑现：2026年企业AI落地的五大关键转向",
-      "link": "https://www.infoq.cn/article/KDjuqv4AzdbJIflaiMyX?utm_source=rss&utm_medium=article",
+      "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+      "link": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-25 09:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/KDjuqv4AzdbJIflaiMyX?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    },
-    {
-      "title": "产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例",
-      "link": "https://www.infoq.cn/article/PmFtzLILdKooX0x5FYUf?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-25 08:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/PmFtzLILdKooX0x5FYUf?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    },
-    {
-      "title": "管AI像带团队：一个内容主编的五层AI工作法｜企业AI应用场景案例",
-      "link": "https://www.infoq.cn/article/I3bSOeehIV0fRuf57fOF?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-24 17:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/I3bSOeehIV0fRuf57fOF?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    },
-    {
-      "title": "测了5套Skills、调了十几次提示词：ToB售前的专业，怎样被AI放大｜企业AI应用场景案例",
-      "link": "https://www.infoq.cn/article/xzOlUs0Gl76uEBkW27d3?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-24 16:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/xzOlUs0Gl76uEBkW27d3?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    },
-    {
-      "title": "平台建好了，员工却不会用？企业 AI 落地如何发挥长效价值？",
-      "link": "https://www.infoq.cn/article/cockclhIW8waaRCxvdVk?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-24 15:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/cockclhIW8waaRCxvdVk?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-25 12:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "other": [
     {
-      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-      "link": "https://www.qbitai.com/2026/12/519324.html",
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/519504.html",
       "source": "qbitai",
-      "pub_date": "2026-12-24 09:46",
-      "summary": "亮出中国版“AI联合科学家”"
+      "pub_date": "2026-12-26 01:41",
+      "summary": "产业AI走向去中心化"
     },
     {
-      "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
-      "link": "https://www.qbitai.com/2026/12/519293.html",
+      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+      "link": "https://www.qbitai.com/2026/12/519467.html",
       "source": "qbitai",
-      "pub_date": "2026-12-24 08:09",
-      "summary": "售价20万元一台"
+      "pub_date": "2026-12-25 07:24",
+      "summary": "脏数据清洗、网页开发一句话搞定"
     },
     {
-      "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
-      "link": "https://www.qbitai.com/2026/12/519165.html",
+      "title": "罕见，马斯克刚收购了一家德国公司",
+      "link": "https://www.qbitai.com/2026/12/519455.html",
       "source": "qbitai",
-      "pub_date": "2026-12-24 04:46",
-      "summary": "AI办公四强浮出水面。"
+      "pub_date": "2026-12-25 06:46",
+      "summary": "“需要制造制造机器的机器”"
     },
     {
-      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
-      "link": "https://www.qbitai.com/2026/12/519077.html",
+      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+      "link": "https://www.qbitai.com/2026/12/519374.html",
       "source": "qbitai",
-      "pub_date": "2026-12-24 04:05",
-      "summary": "通用AI的工业化改造"
+      "pub_date": "2026-12-25 03:37",
+      "summary": "方言也没问题"
     },
     {
-      "title": "别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南",
-      "link": "https://www.infoq.cn/article/eoMAXiYjdWvQ1Af5WlcN?utm_source=rss&utm_medium=article",
+      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+      "link": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-25 10:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/eoMAXiYjdWvQ1Af5WlcN?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-25 18:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ]
 }
