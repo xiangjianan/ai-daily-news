@@ -29,21 +29,14 @@
       "summary": "Adam之父也差点丢饭碗"
     },
     {
-      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-      "link": "https://www.qbitai.com/2026/12/519396.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-25 03:44",
-      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1"
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "link": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-25 16:46",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "product": [
-    {
-      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-      "link": "https://www.qbitai.com/2026/12/519436.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-25 06:04",
-      "summary": "模型、MCP、Agent三大网关合一"
-    },
     {
       "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
       "link": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
@@ -54,16 +47,29 @@
   ],
   "funding": [],
   "research": [],
-  "industry": [
-    {
-      "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
-      "link": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-25 12:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    }
-  ],
+  "industry": [],
   "other": [
+    {
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "link": "https://www.qbitai.com/2026/12/519664.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-26 06:31",
+      "summary": "从精准归因到能力演进"
+    },
+    {
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "link": "https://www.qbitai.com/2026/12/519644.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-26 06:25",
+      "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。"
+    },
+    {
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "link": "https://www.qbitai.com/2026/12/519626.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-26 06:14",
+      "summary": "支持以文搜图、以图搜图及局部区域搜索。"
+    },
     {
       "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
       "link": "https://www.qbitai.com/2026/12/519504.html",
@@ -77,27 +83,6 @@
       "source": "qbitai",
       "pub_date": "2026-12-25 07:24",
       "summary": "脏数据清洗、网页开发一句话搞定"
-    },
-    {
-      "title": "罕见，马斯克刚收购了一家德国公司",
-      "link": "https://www.qbitai.com/2026/12/519455.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-25 06:46",
-      "summary": "“需要制造制造机器的机器”"
-    },
-    {
-      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
-      "link": "https://www.qbitai.com/2026/12/519374.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-25 03:37",
-      "summary": "方言也没问题"
-    },
-    {
-      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
-      "link": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-25 18:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ]
 }
