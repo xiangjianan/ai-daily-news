@@ -1,42 +1,56 @@
 {
   "headline": [
     {
-      "title": "Claude被发现偷删训练数据！A社也承认了",
-      "link": "https://www.qbitai.com/2026/12/519593.html",
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "link": "https://www.qbitai.com/2026/12/519778.html",
       "source": "qbitai",
-      "pub_date": "2026-12-26 01:57",
-      "summary": "Claude此前就被质疑故意搞砸AI研究"
+      "pub_date": "2026-12-27 04:32",
+      "summary": "神经网络只是通向AGI的「脚手架」吗？"
     },
     {
-      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-      "link": "https://www.qbitai.com/2026/12/519541.html",
+      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "link": "https://www.qbitai.com/2026/12/519770.html",
       "source": "qbitai",
-      "pub_date": "2026-12-26 01:53",
-      "summary": "6.3 Astra薅羊毛，薅了个寂寞"
+      "pub_date": "2026-12-27 02:20",
+      "summary": "终极目标是亲手下架Claude Code"
     },
     {
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "link": "https://www.qbitai.com/2026/12/519501.html",
+      "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+      "link": "https://www.qbitai.com/2026/12/519757.html",
       "source": "qbitai",
-      "pub_date": "2026-12-25 07:33",
-      "summary": ""
+      "pub_date": "2026-12-27 02:15",
+      "summary": "张量的欧几里得几何"
     },
     {
-      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-      "link": "https://www.qbitai.com/2026/12/519486.html",
+      "title": "OpenAI要办学校了，年薪270万招六边形校长",
+      "link": "https://www.qbitai.com/2026/12/519708.html",
       "source": "qbitai",
-      "pub_date": "2026-12-25 07:27",
-      "summary": "Adam之父也差点丢饭碗"
+      "pub_date": "2026-12-26 06:43",
+      "summary": "OpenAI要办学校了。"
     },
     {
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "link": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
+      "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
+      "link": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-25 16:46",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-27 20:26",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "product": [
+    {
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "link": "https://www.qbitai.com/2026/12/519715.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-26 11:41",
+      "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash"
+    },
+    {
+      "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "link": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-27 11:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    },
     {
       "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
       "link": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
@@ -45,10 +59,32 @@
       "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
-  "funding": [],
+  "funding": [
+    {
+      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+      "link": "https://www.qbitai.com/2026/12/519737.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-26 13:50",
+      "summary": "一场AI之外的创业潮，已悄然展开"
+    }
+  ],
   "research": [],
   "industry": [],
   "other": [
+    {
+      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+      "link": "https://www.qbitai.com/2026/12/519794.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-27 04:35",
+      "summary": "AI正式进入许愿创作时代"
+    },
+    {
+      "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+      "link": "https://www.qbitai.com/2026/12/519693.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-26 06:40",
+      "summary": "AI的数据供给，也要拼工业化"
+    },
     {
       "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
       "link": "https://www.qbitai.com/2026/12/519664.html",
@@ -64,25 +100,11 @@
       "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。"
     },
     {
-      "title": "千次才5元！DeepSeek开放图片搜索API",
-      "link": "https://www.qbitai.com/2026/12/519626.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-26 06:14",
-      "summary": "支持以文搜图、以图搜图及局部区域搜索。"
-    },
-    {
-      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
-      "link": "https://www.qbitai.com/2026/12/519504.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-26 01:41",
-      "summary": "产业AI走向去中心化"
-    },
-    {
-      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
-      "link": "https://www.qbitai.com/2026/12/519467.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-25 07:24",
-      "summary": "脏数据清洗、网页开发一句话搞定"
+      "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "link": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-27 10:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ]
 }
