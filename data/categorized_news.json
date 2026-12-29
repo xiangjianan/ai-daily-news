@@ -1,48 +1,62 @@
 {
   "headline": [
     {
-      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-      "link": "https://www.qbitai.com/2026/12/519778.html",
+      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "link": "https://www.qbitai.com/2026/12/519945.html",
       "source": "qbitai",
-      "pub_date": "2026-12-27 04:32",
-      "summary": "神经网络只是通向AGI的「脚手架」吗？"
+      "pub_date": "2026-12-28 07:32",
+      "summary": "巨头集体拉闸"
     },
     {
-      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-      "link": "https://www.qbitai.com/2026/12/519770.html",
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "link": "https://www.qbitai.com/2026/12/519889.html",
       "source": "qbitai",
-      "pub_date": "2026-12-27 02:20",
-      "summary": "终极目标是亲手下架Claude Code"
+      "pub_date": "2026-12-28 02:58",
+      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。"
     },
     {
-      "title": "原来OpenAI找到了数学猜想的万能钥匙！",
-      "link": "https://www.qbitai.com/2026/12/519757.html",
+      "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+      "link": "https://www.qbitai.com/2026/12/519877.html",
       "source": "qbitai",
-      "pub_date": "2026-12-27 02:15",
-      "summary": "张量的欧几里得几何"
+      "pub_date": "2026-12-28 00:37",
+      "summary": "6天时间，从弱BSD干到强BSD"
     },
     {
-      "title": "OpenAI要办学校了，年薪270万招六边形校长",
-      "link": "https://www.qbitai.com/2026/12/519708.html",
+      "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+      "link": "https://www.qbitai.com/2026/12/519838.html",
       "source": "qbitai",
-      "pub_date": "2026-12-26 06:43",
-      "summary": "OpenAI要办学校了。"
+      "pub_date": "2026-12-27 11:05",
+      "summary": "7款在研，1款上市，搭建肾病新药矩阵"
     },
     {
-      "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
-      "link": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
+      "title": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
+      "link": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-27 20:26",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-29 12:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "product": [
     {
-      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-      "link": "https://www.qbitai.com/2026/12/519715.html",
+      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "link": "https://www.qbitai.com/2026/12/519893.html",
       "source": "qbitai",
-      "pub_date": "2026-12-26 11:41",
-      "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash"
+      "pub_date": "2026-12-28 03:59",
+      "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。"
+    },
+    {
+      "title": "Jaeger 推出链路追踪 AI 辅助排障预览版",
+      "link": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-28 13:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+    },
+    {
+      "title": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
+      "link": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-28 12:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     },
     {
       "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
@@ -50,61 +64,46 @@
       "source": "infoq",
       "pub_date": "2026-12-27 11:00",
       "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
-    },
-    {
-      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
-      "link": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-26 10:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
-  "funding": [
-    {
-      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-      "link": "https://www.qbitai.com/2026/12/519737.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-26 13:50",
-      "summary": "一场AI之外的创业潮，已悄然展开"
-    }
-  ],
+  "funding": [],
   "research": [],
   "industry": [],
   "other": [
     {
-      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-      "link": "https://www.qbitai.com/2026/12/519794.html",
+      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "link": "https://www.qbitai.com/2026/12/519915.html",
       "source": "qbitai",
-      "pub_date": "2026-12-27 04:35",
-      "summary": "AI正式进入许愿创作时代"
+      "pub_date": "2026-12-28 07:02",
+      "summary": "成本节省率最高达66.5%"
     },
     {
-      "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
-      "link": "https://www.qbitai.com/2026/12/519693.html",
+      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "link": "https://www.qbitai.com/2026/12/519897.html",
       "source": "qbitai",
-      "pub_date": "2026-12-26 06:40",
-      "summary": "AI的数据供给，也要拼工业化"
+      "pub_date": "2026-12-28 05:51",
+      "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。"
     },
     {
-      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
-      "link": "https://www.qbitai.com/2026/12/519664.html",
+      "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+      "link": "https://www.qbitai.com/2026/12/519851.html",
       "source": "qbitai",
-      "pub_date": "2026-12-26 06:31",
-      "summary": "从精准归因到能力演进"
+      "pub_date": "2026-12-27 11:16",
+      "summary": ""
     },
     {
-      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
-      "link": "https://www.qbitai.com/2026/12/519644.html",
+      "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+      "link": "https://www.qbitai.com/2026/12/519825.html",
       "source": "qbitai",
-      "pub_date": "2026-12-26 06:25",
-      "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。"
+      "pub_date": "2026-12-27 11:06",
+      "summary": ""
     },
     {
-      "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
-      "link": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-27 10:00",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "title": "刚刚，AI解决马桶水溅屁股难题",
+      "link": "https://www.qbitai.com/2026/12/519809.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-27 10:55",
+      "summary": ""
     }
   ]
 }
