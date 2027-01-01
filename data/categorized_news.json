@@ -1,39 +1,39 @@
 {
   "headline": [
     {
-      "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
-      "link": "https://www.qbitai.com/2026/12/520049.html",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "link": "https://www.qbitai.com/2026/12/520277.html",
       "source": "qbitai",
-      "pub_date": "2026-12-29 09:20",
-      "summary": "连夜换上DeepSeek"
+      "pub_date": "2026-12-31 03:41",
+      "summary": ""
     },
     {
-      "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
-      "link": "https://www.qbitai.com/2026/12/520043.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-29 07:58",
-      "summary": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。"
-    },
-    {
-      "title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失",
-      "link": "https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&utm_medium=article",
+      "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+      "link": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-30 18:07",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-31 22:53",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     },
     {
-      "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
-      "link": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
+      "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+      "link": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-30 11:04",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-31 19:18",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     },
     {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "techcrunch_ai",
-      "pub_date": "2026-12-28 20:33",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "openai_blog",
+      "pub_date": "2026-12-22 19:00",
+      "summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "source": "openai_blog",
+      "pub_date": "2026-12-22 12:00",
+      "summary": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>"
     }
   ],
   "product": [
@@ -64,11 +64,26 @@
       "source": "qbitai",
       "pub_date": "2026-12-29 09:43",
       "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会"
+    },
+    {
+      "title": "groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能",
+      "link": "https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2026-12-31 13:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "funding": [],
   "research": [],
-  "industry": [],
+  "industry": [
+    {
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "link": "https://www.qbitai.com/2026/12/520260.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-31 03:16",
+      "summary": "让前沿模型真正服务于生产"
+    }
+  ],
   "other": [
     {
       "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
@@ -99,11 +114,11 @@
       "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单"
     },
     {
-      "title": "转转 AI 业务大表迁入 OceanBase 的三步调优实战：从 1200GB 到 200GB",
-      "link": "https://www.infoq.cn/article/xJvXl5Vf6PQTLOi2PrOz?utm_source=rss&utm_medium=article",
+      "title": "InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码",
+      "link": "https://www.infoq.cn/article/pXItMvWoKB6dZ8u3jQeR?utm_source=rss&utm_medium=article",
       "source": "infoq",
-      "pub_date": "2026-12-31 11:22",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/xJvXl5Vf6PQTLOi2PrOz?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
+      "pub_date": "2026-12-31 18:16",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/pXItMvWoKB6dZ8u3jQeR?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ]
 }
