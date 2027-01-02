@@ -1,6 +1,13 @@
 {
   "headline": [
     {
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "link": "https://www.qbitai.com/2026/12/520408.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-31 08:16",
+      "summary": "模型能力用于新的行业作业任务"
+    },
+    {
       "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
       "link": "https://www.qbitai.com/2026/12/520277.html",
       "source": "qbitai",
@@ -27,43 +34,15 @@
       "source": "openai_blog",
       "pub_date": "2026-12-22 19:00",
       "summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>"
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "source": "openai_blog",
-      "pub_date": "2026-12-22 12:00",
-      "summary": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>"
     }
   ],
   "product": [
     {
-      "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-      "link": "https://www.qbitai.com/2026/12/520106.html",
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "link": "https://www.qbitai.com/2026/12/520306.html",
       "source": "qbitai",
-      "pub_date": "2026-12-30 08:09",
-      "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0"
-    },
-    {
-      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-      "link": "https://www.qbitai.com/2026/12/520099.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-30 07:52",
-      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型"
-    },
-    {
-      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
-      "link": "https://www.qbitai.com/2026/12/520085.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-30 06:06",
-      "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列"
-    },
-    {
-      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
-      "link": "https://www.qbitai.com/2026/12/520070.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-29 09:43",
-      "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会"
+      "pub_date": "2026-12-31 05:21",
+      "summary": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测"
     },
     {
       "title": "groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能",
@@ -73,7 +52,15 @@
       "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
-  "funding": [],
+  "funding": [
+    {
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "link": "https://www.qbitai.com/2026/12/520317.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-31 05:28",
+      "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资"
+    }
+  ],
   "research": [],
   "industry": [
     {
@@ -82,43 +69,50 @@
       "source": "qbitai",
       "pub_date": "2026-12-31 03:16",
       "summary": "让前沿模型真正服务于生产"
+    },
+    {
+      "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "link": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "pub_date": "2027-01-02 10:00",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ],
   "other": [
+    {
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "link": "https://www.qbitai.com/2026/12/520409.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-31 08:08",
+      "summary": "「我们真是一群弱智。」"
+    },
+    {
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "link": "https://www.qbitai.com/2026/12/520392.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-31 07:51",
+      "summary": "唐诗、宋词、元曲、明清小说、AI短剧。"
+    },
+    {
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "link": "https://www.qbitai.com/2026/12/520348.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-31 07:40",
+      "summary": "时空稀疏视觉大模型XeeAGI，面世了"
+    },
+    {
+      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+      "link": "https://www.qbitai.com/2026/12/520322.html",
+      "source": "qbitai",
+      "pub_date": "2026-12-31 06:30",
+      "summary": "连10后都进命题组了"
+    },
     {
       "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
       "link": "https://www.qbitai.com/2026/12/520243.html",
       "source": "qbitai",
       "pub_date": "2026-12-30 13:32",
       "summary": "鸡蛋大小，5毫米精度，30米测距不衰减"
-    },
-    {
-      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
-      "link": "https://www.qbitai.com/2026/12/520127.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-30 11:51",
-      "summary": "10余款新品齐发，开发者突破100万"
-    },
-    {
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "link": "https://www.qbitai.com/2026/12/520116.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-30 10:13",
-      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式"
-    },
-    {
-      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-      "link": "https://www.qbitai.com/2026/12/520088.html",
-      "source": "qbitai",
-      "pub_date": "2026-12-30 06:13",
-      "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单"
-    },
-    {
-      "title": "InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码",
-      "link": "https://www.infoq.cn/article/pXItMvWoKB6dZ8u3jQeR?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "pub_date": "2026-12-31 18:16",
-      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/pXItMvWoKB6dZ8u3jQeR?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>"
     }
   ]
 }
